@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Alice",
+    "regNo": "SOC-BCS-001",
+    "departmentCode": "SOC",
+    "classCode": "BCS1A"
+  },
+  {
+    "name": "Bob",
+    "regNo": "SOC-BCS-002",
+    "departmentCode": "SOC",
+    "classCode": "BCS1A"
+  },
+  {
+    "name": "Charlie",
+    "regNo": "SSE-BSE-001",
+    "departmentCode": "SSE",
+    "classCode": "BSE1A"
+  }
+]
+
+

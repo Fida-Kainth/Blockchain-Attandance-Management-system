@@ -1,0 +1,25 @@
+[
+  {
+    "name": "BCS-1A",
+    "code": "BCS1A",
+    "departmentCode": "SOC",
+    "semester": 1,
+    "section": "A"
+  },
+  {
+    "name": "BCS-1B",
+    "code": "BCS1B",
+    "departmentCode": "SOC",
+    "semester": 1,
+    "section": "B"
+  },
+  {
+    "name": "BSE-1A",
+    "code": "BSE1A",
+    "departmentCode": "SSE",
+    "semester": 1,
+    "section": "A"
+  }
+]
+
+

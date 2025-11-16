@@ -1,0 +1,9 @@
+{
+  "description": "Placeholder export for department, class, and student chains. Actual chains are stored in MongoDB 'chains' collection. Use backend /api/validation and /api/*/chain endpoints to export real data.",
+  "exportedAt": "",
+  "departmentChains": [],
+  "classChains": [],
+  "studentChains": []
+}
+
+
